@@ -49,8 +49,10 @@ Cloud server binds to 0.0.0.0:3000 and responds HTTP 200 through the machine's n
 
 ## Publishing status
 
-Requested new name: `bazzdetailing-editorial-concept-mihai` under GitHub account `marandicimihai`. `gh repo create ... --public` failed with `GraphQL: Resource not accessible by integration (createRepository)`. No remote repository was created, and no existing repository or domain was modified. No uncertain mutation remains pending.
+Source is published at [marandicimihai/bazzdetailing-editorial-concept-mihai](https://github.com/marandicimihai/bazzdetailing-editorial-concept-mihai), branch `main`. After Mihai updated the Codex Connector installation to All repositories, the Cloud access check confirmed push permission and Git push succeeded. Only this new demo repository was changed.
 
-Connected Vercel team `My Team` is on Hobby. [Vercel's plan guidance](https://vercel.com/pricing) reserves Hobby for personal/non-commercial use; because this concept is intended for a client pitch, no deployment or paid upgrade was attempted. [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) were checked; this concept has no transactions or SaaS and is clearly labeled as a portfolio demo.
+Enabling GitHub Pages via the API returned `403 Resource not accessible by integration`: the integration can push files but lacks the Pages administration scope. No Pages mutation succeeded and no public deployment URL has been verified.
 
-To publish: create an empty NEW public GitHub repository with the intended unique name and grant this connection write and Pages administration access. Then add its HTTPS origin, push the committed `main` branch, enable Pages from `main` / root, and verify the resulting GitHub-provided URL. Alternatively use an existing Vercel plan that permits this purpose, without buying or changing a plan. No secret values are needed in chat.
+Owner action: open repository **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, and click **Save**. GitHub will display the actual site URL when deployment completes. The files need no build command. After that setting is saved, verify the actual GitHub-provided URL, all relative assets and the desktop/mobile controls before calling the public demo complete.
+
+No paid resources, other repositories, domains or Vercel projects were changed. The existing owner-only Cloud preview and Library source/screenshots are preserved. The source ZIP's README records the current publishing status; screenshots remain the verified local HTTP renders until public Pages deployment can be checked.
