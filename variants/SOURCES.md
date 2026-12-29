@@ -27,3 +27,7 @@ Instrument Sans remains self-hosted from Google Fonts under SIL OFL 1.1; see `..
 ## Original page scope
 
 Root homepage composition, services and controls are retained. Its existing CSS, JavaScript and assets are unchanged. The later user instruction authorized minimal visible-label cleanup: remove the top concept strip and hero image label, shorten the accessible image description, and consolidate truthful portfolio/illustration disclosure into the footer. The empty caption spacer retains the original photograph's frame geometry. No booking, enquiry, payment or contact collection was introduced.
+
+## C — Servicii și adresă
+
+Added after Mihai requested ordinary local-business Romanian instead of catchphrases. C uses a compact text-first composition so the verified service list and address can be read before the illustrative image. The entire page names only BazzDetailing, its four already verified services and its existing address. The headline is “Detailing auto în Chișinău”, the CTA is “Vezi serviciile”, and the lower sections are “Servicii” and “Adresă”. No claims, storytelling, pricing, extra services, bookings or enquiry collection were added. The same approved illustrative BMW asset and existing font/license apply. Original, A, B, their CSS/JS and all earlier assets remain unchanged in this addition.
