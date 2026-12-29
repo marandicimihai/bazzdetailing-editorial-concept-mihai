@@ -12,25 +12,23 @@ menu.addEventListener('click', () => {
   menu.querySelector('span').textContent = open ? '−' : '+';
 });
 navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
-document.addEventListener('click', event => { if (!event.target.closest('.header')) closeMenu(); });
-const dialog = document.querySelector('dialog');
-dialog.addEventListener('keydown', event => {
-  if (event.key !== 'Tab') return;
-  const controls = [...dialog.querySelectorAll('button, a[href]')];
-  const first = controls[0];
-  const last = controls[controls.length - 1];
-  if (event.shiftKey && document.activeElement === first) {
-    event.preventDefault();
-    last.focus();
-  } else if (!event.shiftKey && document.activeElement === last) {
-    event.preventDefault();
-    first.focus();
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    closeMenu();
+    menu.focus();
   }
 });
-document.querySelector('[data-open-demo]').addEventListener('click', () => dialog.showModal());
-dialog.querySelectorAll('.dialog-close, [data-close-demo]').forEach(button => button.addEventListener('click', () => dialog.close()));
-dialog.addEventListener('click', event => { if (event.target === dialog) {
-  const rect = dialog.getBoundingClientRect();
-  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
-}});
+document.addEventListener('click', event => { if (!event.target.closest('.header')) closeMenu(); });
+// Move keyboard focus with the useful in-page navigation, without a simulated enquiry.
+document.querySelectorAll('a[href="#servicii"], a[href="#contact"]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const target = link.hash === '#servicii'
+      ? document.querySelector('#services-title')
+      : document.querySelector('.footer-label');
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector(link.hash).scrollIntoView({block: 'start'});
+    target.focus({preventScroll: true});
+  });
+});

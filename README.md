@@ -1,6 +1,6 @@
 # BazzDetailing — editorial design concept
 
-A standalone, unofficial Romanian landing-page demo for Mihai's portfolio presentation. This is original HTML/CSS/JavaScript, not a screenshot used as a website. It is not affiliated with or approved by BazzDetailing. There are no forms, analytics, requests for personal data, bookings, or payments. The primary CTA demonstrates a native dialog only.
+A standalone, unofficial Romanian landing-page demo for Mihai's portfolio presentation. This is original HTML/CSS/JavaScript, not a screenshot used as a website. It is not affiliated with or approved by BazzDetailing. There are no forms, analytics, requests for personal data, bookings, or payments. The primary CTA leads to the on-page service strip; the secondary link leads to the verified address and public information sources.
 
 ## Run
 
@@ -22,7 +22,7 @@ Open the server root. All asset links are relative, so the same files work at a 
 
 Design process informed by **unslop by Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)), [source skill and references](https://github.com/heydamir/unslop/tree/main/skills/unslop), licensed CC BY 4.0. This project adapts its design guidance, not its example layouts. The supplied concept was already visually focused; implementation replaced its embedded UI with accessible real controls, adjusted typography to Instrument Sans and tightened the mobile composition.
 
-Passes: spacing uses a 4px rhythm; graphite neutrals and one green accent; a shared arrow vocabulary with no decorative icon set; Romanian copy limited to public services; 400–600 type weights; asymmetric desktop / stacked mobile layout; visible keyboard focus and native modal; one approved cropped illustration; no entrance effects or looping motion, with reduced-motion support.
+Passes: spacing uses a 4px rhythm; graphite neutrals and one green accent; a shared arrow vocabulary with no decorative icon set; Romanian copy limited to public services; 400–600 type weights; asymmetric desktop / stacked mobile layout; visible keyboard focus and useful in-page navigation; one approved cropped illustration; no entrance effects or looping motion, with reduced-motion support.
 
 ## Business research
 
@@ -41,18 +41,22 @@ Only the four explicitly listed detailing services informed the page. No prices,
 - **Instrument Sans:** self-hosted variable font from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/instrumentsans). SIL Open Font License 1.1 included at `assets/FONT-LICENSE.txt`. No third-party font requests.
 - Favicon: a simple original coded letter B, not an official business logo.
 
+## Scoped polish pass
+
+Mihai requested a light Unslop pass rather than a redesign. The before page and the two preferred references (Pasio Coffee and Follow Me Flowers) were captured and inspected at 1440px desktop and 390px mobile. Their useful content, quieter labeling and photographic focus informed the detail work; their subject, serif styling, palette and page structures were not copied.
+
+Actual audit findings: a headline usable by almost any service business; a pretend enquiry button/modal; tiny numbered service categories; repeated generic service descriptions; redundant image/demo copy; decorative rules competing with the photograph. No pill badges, cards, gradients or glows existed, so none were invented as problems to fix.
+
+Changes: service-specific Romanian headline; white display text with less aggressive letter spacing and one medium weight; green reserved for the main action and existing wordmark rule; direct service/address anchors; removal of the simulated enquiry modal and its helper text; simpler unboxed service strip; one concise AI-image caption; public directory/Instagram links; shorter visible unofficial-demo disclosure. The approved BMW asset, clipping viewport, typography family, palette, desktop split, mobile stack and sections remain. Escape now restores focus to the mobile menu button, and in-page navigation moves focus to the destination heading. No claims, services, images or transactional functions were added.
+
 ## Validation
 
-Chromium / Playwright through the HTTP server root, not a file preview. Widths 320, 390, 700, 768, 1024, 1440 and 1920 checked for overflow, dialog interaction and navigation. Dialog Escape and both close buttons work and restore focus to the CTA; mobile menu toggles, closes after navigation and on Escape. All internal anchors resolve. Romanian document language, reduced-motion behavior, successful local assets and no JavaScript errors checked. Desktop and mobile full-page screenshots accompany the source delivery. Manual screenshot inspection confirms the hero crop excludes the generated UI.
-
-Cloud server binds to 0.0.0.0:3000 and responds HTTP 200 through the machine's non-loopback address. The Cloud launcher is configured to restart this exact server on wake. The authenticated Cloud preview URL returns HTTP 401 from an unauthenticated request, so the owner's authenticated browser access could not be independently confirmed. It is an owner-only review preview, not a public deployment.
+Chromium through the real HTTP entry point, at widths 320, 390, 700, 768, 1024, 1440 and 1920. Overflow, mobile menu, Escape/focus restoration, useful service/address anchors, asset loading, noindex and Romanian language are checked. The display remains static and respects reduced motion. Before/after desktop/mobile screenshots and side-by-side comparisons accompany the polish delivery. Automated accessibility checks supplement visual and keyboard inspection; they do not certify every assistive technology.
 
 ## Publishing status
 
 Source is published at [marandicimihai/bazzdetailing-editorial-concept-mihai](https://github.com/marandicimihai/bazzdetailing-editorial-concept-mihai), branch `main`. After Mihai updated the Codex Connector installation to All repositories, the Cloud access check confirmed push permission and Git push succeeded. Only this new demo repository was changed.
 
-Enabling GitHub Pages via the API returned `403 Resource not accessible by integration`: the integration can push files but lacks the Pages administration scope. No Pages mutation succeeded and no public deployment URL has been verified.
+GitHub Pages is enabled on `main` / root, and the public entry point is [the BazzDetailing concept](https://marandicimihai.github.io/bazzdetailing-editorial-concept-mihai/). The original deployment was verified at 1440×1000 and 390×844, including the approved BMW asset, all CSS/JS/font loads, no horizontal overflow, and keyboard controls. The scoped polish is published to this same entry point and checked again after deployment.
 
-Owner action: open repository **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, and click **Save**. GitHub will display the actual site URL when deployment completes. The files need no build command. After that setting is saved, verify the actual GitHub-provided URL, all relative assets and the desktop/mobile controls before calling the public demo complete.
-
-No paid resources, other repositories, domains or Vercel projects were changed. The existing owner-only Cloud preview and Library source/screenshots are preserved. The source ZIP's README records the current publishing status; screenshots remain the verified local HTTP renders until public Pages deployment can be checked.
+No paid resources, other repositories, domains or Vercel projects are involved. Existing Library source and previews remain available through version history. The illustration provenance and font license above apply unchanged.
