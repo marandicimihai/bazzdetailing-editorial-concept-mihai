@@ -47,7 +47,7 @@ Mihai requested a light Unslop pass rather than a redesign. The before page and 
 
 Actual audit findings: a headline usable by almost any service business; a pretend enquiry button/modal; tiny numbered service categories; repeated generic service descriptions; redundant image/demo copy; decorative rules competing with the photograph. No pill badges, cards, gradients or glows existed, so none were invented as problems to fix.
 
-Changes: service-specific Romanian headline; white display text with less aggressive letter spacing and one medium weight; green reserved for the main action and existing wordmark rule; direct service/address anchors; removal of the simulated enquiry modal and its helper text; simpler unboxed service strip; one concise AI-image caption; public directory/Instagram links; shorter visible unofficial-demo disclosure. The approved BMW asset, clipping viewport, typography family, palette, desktop split, mobile stack and sections remain. Escape now restores focus to the mobile menu button, and in-page navigation moves focus to the destination heading. No claims, services, images or transactional functions were added.
+Changes: service-specific Romanian headline; white display text with less aggressive letter spacing and one medium weight; green reserved for the main action and existing wordmark rule; direct service/address anchors; removal of the simulated enquiry modal and its helper text; simpler unboxed service strip; a discreet footer illustration credit; public directory/Instagram links; shorter visible unofficial-demo disclosure. The approved BMW asset, clipping viewport, typography family, palette, desktop split, mobile stack and sections remain. Escape now restores focus to the mobile menu button, and in-page navigation moves focus to the destination heading. No claims, services, images or transactional functions were added.
 
 ## Validation
 
@@ -60,3 +60,7 @@ Source is published at [marandicimihai/bazzdetailing-editorial-concept-mihai](ht
 GitHub Pages is enabled on `main` / root, and the public entry point is [the BazzDetailing concept](https://marandicimihai.github.io/bazzdetailing-editorial-concept-mihai/). The original deployment was verified at 1440×1000 and 390×844, including the approved BMW asset, all CSS/JS/font loads, no horizontal overflow, and keyboard controls. The scoped polish is published to this same entry point and checked again after deployment.
 
 No paid resources, other repositories, domains or Vercel projects are involved. Existing Library source and previews remain available through version history. The illustration provenance and font license above apply unchanged.
+
+## Layout alternatives
+
+The comparison page is at `/variants/`, with Studio Night at `/variants/a/` and Atelier Editorial at `/variants/b/`. These have their own stylesheet and reuse only the existing approved BMW image and font. Studio Night is a full-height image scene; Atelier Editorial leads with a panoramic image band above a broad typographic row. The original retains its layout, styles, scripts and assets, with only the later-requested public label cleanup in its HTML. Exact visual references, composition principles, image provenance and licenses are documented in [variants/SOURCES.md](variants/SOURCES.md).
